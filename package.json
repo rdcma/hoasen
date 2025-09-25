@@ -1,0 +1,36 @@
+{
+  "name": "hoasen",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch server/server.ts",
+    "build": "esbuild client/main.ts --bundle --sourcemap --outfile=public/main.js",
+    "start": "tsx server/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@langchain/google-genai": "^0.2.18",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "esbuild": "^0.25.10",
+    "express": "^5.1.0",
+    "langchain": "^0.3.34",
+    "marked": "^16.3.0",
+    "morgan": "^1.10.1",
+    "tsx": "^4.20.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  }
+}
